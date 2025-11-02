@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / Distribution
+build/
+dist/
+*.spec
+
+# Environment files
+.env.local
+.env.development
+.env.production
+*.env
+
+# FastAPI / Uvicorn specific
+*.sqlite3
+instance/
+uploads/
+staticfiles/
+
+# Test / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.mypy_cache/
+.cache/
+
+# Jupyter / Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+docker-compose.override.yml
+.dockerignore
